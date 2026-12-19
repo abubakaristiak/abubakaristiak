@@ -51,7 +51,7 @@ With a solid foundation in **Data Structures & Algorithms (DSA)**, **Object-Orie
 - 🟠 **Codeforces**: 1084
 - 🔵 **CodeChef**: 1484 (2★)
 - 🟢 **LeetCode**: 1534
-- ⏱️ **WakaTime**: 260+ hours
+- ⏱️ **WakaTime**: 360+ hours
 
 <p align="center">
   <img src="https://codeforces-readme-stats.vercel.app/api/badge?username=abubakar119147" alt="Codeforces" height="28"/>
